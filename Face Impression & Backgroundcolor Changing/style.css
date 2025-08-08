@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: background 0.5s ease;
+    padding: 50px;
+    background-color: black;
+}
+.container {
+    max-width: 400px;
+    margin: auto;
+    background: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+ -webkit-box-reflect: below 1px linear-gradient(transparent , transparent , #b9b9b944) ;
+}
+.container p{
+    font-size: x-large;
+    color: black;
+    font-weight: 600;
+}
+h2{
+    color: #007bff;
+    text-shadow: 2px 3px 5px gray;
+    margin-left: 20px;
+    cursor: pointer;
+}
+h2:hover{
+    color: #62a9f4;
+    text-shadow: none;
+}
+select, button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button {
+    background: #007bff;
+    font-size: x-large;
+    font-weight: 700;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+button:focus{
+    background-color: #62a9f4;
+}
